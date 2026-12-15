@@ -3,3 +3,4 @@ h1 { font-size: 2rem; margin-bottom: .25rem; }
 h2 { font-size: 1.2rem; margin-top: 2rem; }
 a { color: #a34a00; }
 footer { margin-top: 3rem; font-size: .9rem; color: #666; }
+.selo img { display: block; margin: 1.5rem 0 .5rem; }
